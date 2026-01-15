@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 200px;
+            height: 40px;
+            border: 1px solid black;
+        }
+        .static{
+            position: static;
+            background-color: chartreuse;
+ }
+ .sticky{
+    position: sticky;
+    top: 0;
+    background-color: crimson;
+    left:400px;
+
+ }
+ .fixed{
+     position: fixed;
+    top: 10px;
+    background-color: rgb(74, 119, 69);
+    right: 10px;
+
+ }
+ .relative{
+position: relative;
+background-color: aqua;
+top: 10px;
+left: 10px;
+height: 100px;
+width: 300px;
+ }
+ .absolute{
+    position: absolute;
+    background-color: coral;
+    top: 10px;
+    left: 50px;
+
+ }
+    </style>
+</head>
+<body>
+<div class="static">Div with normal position</div>
+<div class="sticky">Div with sticky position</div>
+<div class="relative">Div with relative position
+<div class="absolute">Div with absolute position</div>
+</div>
+<div class="fixed">Div with fixed position</div>
+
+</body>
+</html>
